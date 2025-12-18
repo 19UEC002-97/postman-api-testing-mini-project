@@ -1,0 +1,86 @@
+{
+	"info": {
+		"_postman_id": "008ebdc1-a52f-4396-af17-237e2b4b3691",
+		"name": "Mini-project",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "50720924",
+		"_collection_link": "https://arpita-ece-nita-2320768.postman.co/workspace/9855ea42-b635-45b4-84de-bc475d546ca9/collection/50720924-008ebdc1-a52f-4396-af17-237e2b4b3691?action=share&source=collection_link&creator=50720924"
+	},
+	"item": [
+		{
+			"name": "whoami",
+			"request": {
+				"method": "GET",
+				"header": [
+					{
+						"key": "sec-ch-ua-platform",
+						"value": "\"Windows\""
+					},
+					{
+						"key": "Referer",
+						"value": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Scripting/JSON"
+					},
+					{
+						"key": "User-Agent",
+						"value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36"
+					},
+					{
+						"key": "sec-ch-ua",
+						"value": "\"Chromium\";v=\"142\", \"Google Chrome\";v=\"142\", \"Not_A Brand\";v=\"99\""
+					},
+					{
+						"key": "sec-ch-ua-mobile",
+						"value": "?0"
+					}
+				],
+				"url": {
+					"raw": "https://developer.mozilla.org/api/v1/whoami",
+					"protocol": "https",
+					"host": [
+						"developer",
+						"mozilla",
+						"org"
+					],
+					"path": [
+						"api",
+						"v1",
+						"whoami"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "get",
+			"request": {
+				"method": "GET",
+				"header": []
+			},
+			"response": []
+		},
+		{
+			"name": "post",
+			"request": {
+				"method": "GET",
+				"header": []
+			},
+			"response": []
+		},
+		{
+			"name": "update",
+			"request": {
+				"method": "GET",
+				"header": []
+			},
+			"response": []
+		},
+		{
+			"name": "delete",
+			"request": {
+				"method": "GET",
+				"header": []
+			},
+			"response": []
+		}
+	]
+}
